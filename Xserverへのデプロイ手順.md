@@ -71,3 +71,4 @@
 - [frontend] `pm2 start`
 
 ※Laravel側は特になにもしなくていい
+- 必要に応じてマイグレーションとseederを実行
