@@ -64,7 +64,11 @@
 - SESSION_DOMAIN='ace010123.xsrv.jp'
 
 # デプロイ作業
+- pm2の停止
+  - `cd frontend`
+  - `pm2 stop all`
 - git pull
+  - `best-costume`フォルダで
 - ファイルの書き換え
 - [frontend] `npm run build`
   - 正常終了すること
