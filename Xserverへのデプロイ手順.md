@@ -1,6 +1,6 @@
-# ソースの編集
+### ソースの編集（対応時の備忘）
 
-## frontend/composables/useApiFetch.tsの編集
+### frontend/composables/useApiFetch.tsの編集
 
 ```ts
    const defaultOptions: UseFetchOptions<T> = {
@@ -11,7 +11,7 @@
      headers: {
 ```
 
-## frontend/layouts/default.vueの編集
+### frontend/layouts/default.vueの編集
 ```vue
    <v-app class="bg-back">
      <header class="tw-flex tw-justify-between tw-p-8">
@@ -23,7 +23,7 @@
          <v-text-field
 ```
 
-## frontend/layouts/section.vueの編集
+### frontend/layouts/section.vueの編集
 ```vue
    <div class="bg-back">
      <header class="tw-flex tw-justify-between tw-p-8">
@@ -34,7 +34,7 @@
        <div class="tw-flex tw-w-80 tw-gap-5">
 ```
 
-## frontend/package.jsonの編集
+### frontend/package.jsonの編集
 ```json
    "name": "nuxt-app",
    "private": true,
@@ -42,7 +42,7 @@
 +  "type": "commonjs",
    "scripts": {
 ```
-## frontend/pages/login.vueの編集
+### frontend/pages/login.vueの編集
 
 ```vue
    <div class="d-flex justify-center align-center tw-h-screen">
@@ -53,7 +53,7 @@
        </div>
 ```
 
-## Laravelの.env編集
+### Laravelの.env編集
 
 - APP_NAME
 - APP_KEY
